@@ -34,5 +34,5 @@ Course: CS 4361 Computer Graphics
 
 ## More Information
 You can find more detail about how to use these tools in our other **Wiki Pages**
-- [Resource Doc](../../wiki/Resource-Doc)
+- [Resource Doc](wiki/Resource-Doc)
 - [Development Timeline](../../wiki/Development-Timeline)
