@@ -1,4 +1,4 @@
-## Resource Doc
+## To get started
 Here you will find information on how to get started!
 
 - [Visual Studio 2022](https://visualstudio.microsoft.com/)
